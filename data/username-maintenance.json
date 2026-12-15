@@ -1,18 +1,23 @@
 {
   "missing": {
+    "aurriel": {
+      "first": 1797371029,
+      "last": 1797371029,
+      "status": "not_found"
+    },
     "naiked": {
       "first": 1796354090,
-      "last": 1797269420,
+      "last": 1797371029,
       "status": "not_found"
     },
     "rand0mihero3": {
       "first": 1796735838,
-      "last": 1797269420,
+      "last": 1797371029,
       "status": "not_found"
     },
     "rand0mihero4": {
       "first": 1796735838,
-      "last": 1797269420,
+      "last": 1797371029,
       "status": "not_found"
     }
   }
